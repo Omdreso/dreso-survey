@@ -1,0 +1,48 @@
+# Streamlit Configuration
+# Customize the appearance and behavior of your survey app
+
+[theme]
+# Primary color for interactive elements (buttons, sliders, etc.)
+primaryColor = "#FF4B4B"
+
+# Background color
+backgroundColor = "#FFFFFF"
+
+# Secondary background color (for sidebars, code blocks)
+secondaryBackgroundColor = "#F0F2F6"
+
+# Text color
+textColor = "#262730"
+
+# Font family
+font = "sans serif"
+
+[server]
+# Set to true to enable CORS for embedding
+enableCORS = false
+
+# Set to true to enable XSRF protection
+enableXsrfProtection = true
+
+# Maximum upload size (MB) - increase if needed for large datasets
+maxUploadSize = 200
+
+# Enable WebSocket compression
+enableWebsocketCompression = true
+
+[browser]
+# Automatically open browser on startup (local development only)
+gatherUsageStats = false
+
+# Server address
+serverAddress = "localhost"
+
+# Server port
+serverPort = 8501
+
+[runner]
+# Rerun the script automatically when source code changes (development only)
+magicEnabled = true
+
+# Faster reruns
+fastReruns = true

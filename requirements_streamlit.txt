@@ -1,0 +1,10 @@
+# Streamlit Survey App - Requirements
+# Use this file for deploying to Streamlit Cloud or other hosting platforms
+
+# Core dependencies
+streamlit>=1.28.0
+pandas>=2.0.0
+
+# Optional: For enhanced features
+# openpyxl>=3.1.0  # For Excel export
+# plotly>=5.17.0   # For interactive charts in admin panel
